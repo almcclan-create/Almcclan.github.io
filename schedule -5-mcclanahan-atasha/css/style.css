@@ -1,0 +1,13 @@
+table, th, td{
+    border: 1px solid black;
+    padding: 5px;
+}
+tr{
+    background-color: rgba(97, 127, 118, 0.742);
+}
+.sec{
+    background-color: rgba(47, 79, 79, 0.812);
+}
+table{
+    background-color: rgba(210, 237, 210, 0.849);
+}

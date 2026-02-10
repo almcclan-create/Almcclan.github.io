@@ -1,0 +1,41 @@
+div{
+    background-color: lightpink;
+    border: solid;
+    margin: 25px;
+}
+body{
+    width: 1366px;
+    height: 768px;
+    background-color: pink;
+}
+h1{
+    background-color:palevioletred;
+    text-align: center;
+    margin: 0px;
+}
+h2{
+    background-color: darkorchid;
+    text-align: center;
+    margin: 0px;
+}
+ol{
+    background-color:violet;
+    width: 50%;
+    margin: auto;
+}
+hr{
+    width: 50%;
+}
+a{
+    background-color: mistyrose;
+    padding-right: 300px;
+
+}
+a:hover{
+    background-color:darkmagenta;
+}
+#section{ 
+    height: 600px;
+    width: 700px;
+    margin: auto;
+}

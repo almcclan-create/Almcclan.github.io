@@ -1,0 +1,15 @@
+h1{
+    text-align: center;
+}
+section.guide{
+   height: 300%;
+}
+section.guide h3{
+    text-align: left;
+    width: 50%;
+    height: 200px;
+}
+section.guide img{
+    float:right;
+
+}

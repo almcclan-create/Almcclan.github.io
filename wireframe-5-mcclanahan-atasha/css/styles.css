@@ -1,0 +1,42 @@
+div {
+    background-color:aquamarine;
+    width: 100%;
+}
+div div {
+    background-color:blueviolet;
+    width: 45%;
+    padding: 2.5%;
+    float: left;
+}
+#card { 
+    background-color:antiquewhite;
+    padding: 10px;
+    clear: both;
+
+}
+.links {
+    background-color:darkslateblue;
+    clear: both;
+    text-align: center;
+}
+hr{
+    background-color: teal;
+} 
+a{ 
+    background-color: rgb(147, 147, 241);
+    padding-right: 300px;
+}
+a:hover{
+    background-color: darkslateblue;
+}
+ul{
+    background-color: lightblue;
+    width: 50%;
+    margin: auto;
+}
+img{
+    background-color: aquamarine;
+    padding: 20px;
+    margin: 25px;
+
+}

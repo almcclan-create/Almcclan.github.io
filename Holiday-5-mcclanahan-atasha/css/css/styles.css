@@ -1,0 +1,38 @@
+h1{
+    text-align: center;
+}
+section.top{
+    background-color: rgba(240, 149, 84, 0.713);
+    height: 650px;
+ }
+div.diaginal{
+    width: 0px;
+    height: 0px;
+    border-right: 100vw solid transparent;
+    border-bottom: 13.9vw solid white;
+    margin-top: -13.9vw;
+}
+section.bottom{
+    background-color: white;
+}
+section.bottom h2{
+    text-align: right;
+}
+
+h1.center{
+    position: absolute;
+    font-size: 8cm;
+    top: 20vh;
+    left: 35vw;
+}
+section.top img{
+   opacity: 0.7;
+   height: 400px;
+   float: right;
+   
+}
+section.bottom img{
+    width: 500px;
+    height: 400px;
+    opacity: 0.7;
+}
